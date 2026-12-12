@@ -6,15 +6,15 @@
 <br/>
 
 <a href="mailto:rishabh19v16@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white"/>
+<a href="https://github.com/RishuV19">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+%2F+ML+Enthusiast;Building+Intelligent+Applications;Hackathon+Winner+%7C+Patent+Contributor;Turning+Ideas+Into+Real+Products" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+%2F+ML+Enthusiast;Building+Intelligent+Applications;Hackathon+Winner+%7C+Patent+Contributor;Turning+Ideas+Into+Reality" />
 
 </div>
 
@@ -26,13 +26,13 @@
 
 ### Hey, I'm Rishabh 👋
 
-I'm a Computer Science Engineering student at **Chandigarh University**, passionate about building full-stack products and intelligent applications.
+I'm a Computer Science Engineering student at **Chandigarh University**, passionate about building intelligent applications and solving real-world problems through technology.
 
-I enjoy combining modern web technologies, AI, and machine learning to create solutions that solve real-world problems.
+I enjoy working at the intersection of **Full-Stack Development, Artificial Intelligence, and Machine Learning**.
 
-My journey includes building AI-powered platforms, contributing to patent applications, competing in hackathons, and working on real-world development projects.
+I love transforming ideas into working products, experimenting with emerging technologies, and participating in hackathons.
 
-> "Ideas are everywhere. I believe in building the ones that matter."
+> "Don't just imagine what's possible. Build it."
 
 </td>
 <td width="35%" valign="top">
@@ -43,9 +43,9 @@ My journey includes building AI-powered platforms, contributing to patent applic
 |---|---|
 | 🎓 | B.E. Computer Science |
 | 🏫 | Chandigarh University |
-| 💻 | Full Stack Development |
-| 🤖 | AI & Machine Learning |
-| 🏆 | Multiple Hackathon Wins |
+| 💻 | Full Stack Developer |
+| 🤖 | AI / ML Enthusiast |
+| 🏆 | Hackathon Winner |
 | 📜 | 3 Patent Contributions |
 | 💼 | Former Wipro Intern |
 | 📚 | 25+ Certifications |
@@ -56,12 +56,6 @@ My journey includes building AI-powered platforms, contributing to patent applic
 
 <br/>
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/RishuV19/RishuV19/output/snake-dark.svg" alt="Contribution Snake" width="100%"/>
-
-</div>
-
 ---
 
 <h3 align="center">⚡ What I work with</h3>
@@ -70,7 +64,7 @@ My journey includes building AI-powered platforms, contributing to patent applic
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,typescript,sql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,typescript&theme=dark"/>
 
 <br/><br/>
 
@@ -80,21 +74,21 @@ My journey includes building AI-powered platforms, contributing to patent applic
 
 <br/><br/>
 
-**Database, AI & Tools**
+**Database & Tools**
 
 <img src="https://skillicons.dev/icons?i=firebase,postgres,git,github,linux,vscode&theme=dark"/>
 
 </div>
 
 <p align="center">
-<sub>Development — React, Node.js, Express, FastAPI · Data — PostgreSQL, Firebase · AI — Gemini, scikit-learn · Languages — Python, C++, C, TypeScript</sub>
+<sub>Development — React, Node.js, Express, FastAPI · Databases — PostgreSQL, Firebase · AI — Gemini, scikit-learn · Languages — Python, C++, C, TypeScript</sub>
 </p>
 
 <br/>
 
 ---
 
-<h3 align="center">🚀 Things I'm building</h3>
+<h3 align="center">🚀 Featured Projects</h3>
 
 <table width="100%">
 <tr>
@@ -104,16 +98,21 @@ My journey includes building AI-powered platforms, contributing to patent applic
 
 **Campus Placement Intelligence Platform**
 
-An AI-augmented placement platform designed to replace self-claimed resumes with verifiable skill profiles and live telemetry.
+An AI-augmented placement platform that replaces self-claimed resumes with verifiable skill profiles and live telemetry.
+
+**Highlights**
 
 - Candidate, employer, institution and faculty portals.
-- ML-based salary-tier prediction.
-- Analytics using 12,000+ hiring records.
-- AI resume tailoring and learning paths.
+- Salary prediction using Machine Learning.
+- Analytics on 12,000+ hiring records.
+- AI-powered resume tailoring.
+- Personalized learning paths.
 - Voice-based mock interviews.
 - Browser-based proctoring.
 
-**Stack:** React, TypeScript, Node.js, Firebase, FastAPI, scikit-learn.
+**Tech Stack**
+
+React · TypeScript · Node.js · Express · Firebase · FastAPI · scikit-learn · Monaco Editor
 
 </td>
 <td width="50%" valign="top">
@@ -122,7 +121,9 @@ An AI-augmented placement platform designed to replace self-claimed resumes with
 
 **AI-Powered Email Management Platform**
 
-A full-stack platform focused on intelligent email organization and workflow automation.
+A full-stack platform designed to make email management smarter and more efficient.
+
+**Highlights**
 
 - Email organization and prioritization.
 - Intelligent classification.
@@ -130,7 +131,9 @@ A full-stack platform focused on intelligent email organization and workflow aut
 - Integrated application logic.
 - Improved email management efficiency.
 
-**Stack:** Full Stack Development, AI Integration.
+**Duration**
+
+November 2024 – January 2025
 
 </td>
 </tr>
@@ -142,22 +145,22 @@ A full-stack platform focused on intelligent email organization and workflow aut
 
 <h3 align="center">🏆 Achievements & Recognition</h3>
 
-<table align="center" width="100%">
+<table width="100%">
 <tr>
 <td align="center" width="50%">
 
-🥇 **First Prize**
+### 🥇 First Prize
 
-Pre AI Summit Hackathon
+**Pre AI Summit Hackathon**
 
 IIT Ropar
 
 </td>
 <td align="center" width="50%">
 
-🥇 **First Prize**
+### 🥇 First Prize
 
-STACK SPRINT 1.0
+**STACK SPRINT 1.0**
 
 Chandigarh University
 
@@ -166,18 +169,18 @@ Chandigarh University
 <tr>
 <td align="center" width="50%">
 
-🥇 **Winner**
+### 🥇 Winner
 
-Internal Smart India Hackathon
+**Internal Smart India Hackathon**
 
 Chandigarh University
 
 </td>
 <td align="center" width="50%">
 
-🥈 **Second Prize**
+### 🥈 Second Prize
 
-Peace of Code Hackathon
+**Peace of Code Hackathon**
 
 IIT Ropar
 
@@ -186,14 +189,16 @@ IIT Ropar
 <tr>
 <td align="center" width="50%">
 
-🥈 **Second Position**
+### 🥈 Second Position
 
-Vibe Coding Hackathon
+**Vibe Coding Hackathon**
 
 </td>
 <td align="center" width="50%">
 
-🏅 **Excellence Achievers Award**
+### 🏅 Excellence Award
+
+**Excellence Achievers Award**
 
 Chandigarh University
 
@@ -207,14 +212,20 @@ Chandigarh University
 
 <h3 align="center">📜 Patents & Innovation</h3>
 
+<div align="center">
+
+<sub>Contributing to innovative ideas and technology-driven solutions.</sub>
+
+</div>
+
 <details>
-<summary><b>Explore my patent contributions — 3 applications</b></summary>
+<summary><b>🔬 Explore my 3 patent contributions</b></summary>
 
 <br/>
 
 **01. AI-Driven Wearable System for Air-Based Multi-Instrument Musical Performance**
 
-Patent Number: `202611068506`
+Patent No: `202611068506`
 
 ---
 
@@ -222,13 +233,13 @@ Patent Number: `202611068506`
 
 Bio-Signal Feedback & Adaptive Light Regulation.
 
-Patent Number: `202611092906`
+Patent No: `202611092906`
 
 ---
 
 **03. AquaCool Skin – Dual-Function Surface for Atmospheric Water Harvesting and Passive Cooling**
 
-Patent Number: `202611114827`
+Patent No: `202611114827`
 
 </details>
 
@@ -236,44 +247,47 @@ Patent Number: `202611114827`
 
 ---
 
-<h3 align="center">💼 Experience</h3>
+<h3 align="center">💼 Professional Experience</h3>
 
 <table width="100%">
 <tr>
 <td valign="top">
 
-**Web Developer — Rotaract International Club**
+### Web Developer — Rotaract International Club
 
 <sub>June 2025 – Present</sub>
 
 - Developed and maintained web interfaces for club initiatives.
-- Worked on application integration and troubleshooting.
-- Collaborated with team members to deliver digital solutions.
+- Contributed to application integration.
+- Troubleshot and resolved technical issues.
+- Collaborated on functional digital solutions.
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-**Android App Developer Intern — Wipro**
+### Android App Developer Intern — Wipro
 
 <sub>November 2024 – January 2025</sub>
 
 - Contributed to Android application development.
-- Enhanced application UI and performance.
-- Worked on debugging and application functionality.
+- Improved application UI and performance.
+- Worked on debugging and functionality improvements.
+- Collaborated with the development team.
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-**Volunteer & Hackathon Participant — Chandigarh University**
+### Volunteer & Hackathon Participant — Chandigarh University
 
 <sub>2024 – Present</sub>
 
-- Participated in technical showcases and hackathons.
-- Volunteered in university technical and cultural events.
+- Volunteered in technical and cultural events.
+- Participated in project expos and hackathons.
+- Contributed to technical showcases.
 
 </td>
 </tr>
@@ -287,13 +301,25 @@ Patent Number: `202611114827`
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=06B6D4&icon_color=06B6D4&text_color=8A8FA3&count_private=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RishuV19&show_icons=true&theme=transparent&hide_border=true&title_color=06B6D4&icon_color=06B6D4&text_color=8A8FA3&count_private=true"/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=06B6D4&text_color=8A8FA3&langs_count=6"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishuV19&layout=compact&theme=transparent&hide_border=true&title_color=06B6D4&text_color=8A8FA3&langs_count=6"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com/?user=RishuV19&theme=transparent&hide_border=true&background=00000000&stroke=06B6D4&ring=06B6D4&fire=7C3AED&currStreakLabel=06B6D4&sideLabels=8A8FA3&currStreakNum=ffffff&sideNums=ffffff&dates=8A8FA3"/>
+
+</div>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true&background=00000000&stroke=06B6D4&ring=06B6D4&fire=7C3AED&currStreakLabel=06B6D4&sideLabels=8A8FA3&currStreakNum=ffffff&sideNums=ffffff&dates=8A8FA3"/>
+---
+
+<h3 align="center">📈 Contribution Activity</h3>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RishuV19&bg_color=0D1117&color=06B6D4&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
@@ -313,7 +339,7 @@ Bachelor of Engineering — Computer Science Engineering
 
 <br/>
 
-🏅 **25+ Certifications**
+**25+ Certifications**
 
 Data Science · Full-Stack Development · Cybersecurity · Psychology · Creative Problem-Solving
 
@@ -331,17 +357,13 @@ Data Science · Full-Stack Development · Cybersecurity · Psychology · Creativ
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/RishuV19">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=RishuV19&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS"/>
 
 <br/><br/>
 
