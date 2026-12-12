@@ -58,7 +58,7 @@ My journey includes building AI-powered platforms, contributing to patent applic
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake-dark.svg" alt="Contribution Snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/RishuV19/RishuV19/output/snake-dark.svg" alt="Contribution Snake" width="100%"/>
 
 </div>
 
