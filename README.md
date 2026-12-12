@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+%2F+ML+Enthusiast;Building+Intelligent+Applications;Hackathon+Winner+%7C+Patent+Contributor;Turning+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+%2F+ML+Enthusiast;Building+Intelligent+Applications;Hackathon+Winner+%7C+Patent+Contributor;Turning+Ideas+Into+Reality"/>
 
 </div>
 
@@ -30,7 +30,7 @@ I'm a Computer Science Engineering student at **Chandigarh University**, passion
 
 I enjoy working at the intersection of **Full-Stack Development, Artificial Intelligence, and Machine Learning**.
 
-I love transforming ideas into working products, experimenting with emerging technologies, and participating in hackathons.
+My journey includes developing AI-powered platforms, contributing to patent applications, competing in hackathons, and building practical software solutions.
 
 > "Don't just imagine what's possible. Build it."
 
@@ -58,7 +58,19 @@ I love transforming ideas into working products, experimenting with emerging tec
 
 ---
 
-<h3 align="center">⚡ What I work with</h3>
+<h3 align="center">🐍 My Contribution Journey</h3>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/RishuV19/RishuV19/output/snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+
+</div>
+
+<br/>
+
+---
+
+<h3 align="center">⚡ Tech Stack</h3>
 
 <div align="center">
 
@@ -74,7 +86,7 @@ I love transforming ideas into working products, experimenting with emerging tec
 
 <br/><br/>
 
-**Database & Tools**
+**Database & Developer Tools**
 
 <img src="https://skillicons.dev/icons?i=firebase,postgres,git,github,linux,vscode&theme=dark"/>
 
@@ -94,17 +106,17 @@ I love transforming ideas into working products, experimenting with emerging tec
 <tr>
 <td width="50%" valign="top">
 
-<h3>🧠 CapAble</h3>
+### 🧠 CapAble
 
 **Campus Placement Intelligence Platform**
 
-An AI-augmented placement platform that replaces self-claimed resumes with verifiable skill profiles and live telemetry.
+An AI-augmented placement platform designed to replace self-claimed resumes with verifiable skill profiles and live telemetry.
 
 **Highlights**
 
 - Candidate, employer, institution and faculty portals.
-- Salary prediction using Machine Learning.
-- Analytics on 12,000+ hiring records.
+- Salary-tier prediction using Machine Learning.
+- Job-market analytics using 12,000+ hiring records.
 - AI-powered resume tailoring.
 - Personalized learning paths.
 - Voice-based mock interviews.
@@ -117,11 +129,11 @@ React · TypeScript · Node.js · Express · Firebase · FastAPI · scikit-learn
 </td>
 <td width="50%" valign="top">
 
-<h3>📩 MailIQ</h3>
+### 📩 MailIQ
 
 **AI-Powered Email Management Platform**
 
-A full-stack platform designed to make email management smarter and more efficient.
+A full-stack platform focused on making email management smarter and more efficient.
 
 **Highlights**
 
@@ -196,11 +208,9 @@ IIT Ropar
 </td>
 <td align="center" width="50%">
 
-### 🏅 Excellence Award
+### 🏅 Excellence Achievers Award
 
-**Excellence Achievers Award**
-
-Chandigarh University
+**Chandigarh University**
 
 </td>
 </tr>
@@ -213,9 +223,7 @@ Chandigarh University
 <h3 align="center">📜 Patents & Innovation</h3>
 
 <div align="center">
-
 <sub>Contributing to innovative ideas and technology-driven solutions.</sub>
-
 </div>
 
 <details>
@@ -260,7 +268,7 @@ Patent No: `202611114827`
 - Developed and maintained web interfaces for club initiatives.
 - Contributed to application integration.
 - Troubleshot and resolved technical issues.
-- Collaborated on functional digital solutions.
+- Collaborated with team members to deliver digital solutions.
 
 </td>
 </tr>
@@ -272,7 +280,7 @@ Patent No: `202611114827`
 <sub>November 2024 – January 2025</sub>
 
 - Contributed to Android application development.
-- Improved application UI and performance.
+- Enhanced application UI and performance.
 - Worked on debugging and functionality improvements.
 - Collaborated with the development team.
 
@@ -285,7 +293,7 @@ Patent No: `202611114827`
 
 <sub>2024 – Present</sub>
 
-- Volunteered in technical and cultural events.
+- Volunteered in university technical and cultural events.
 - Participated in project expos and hackathons.
 - Contributed to technical showcases.
 
