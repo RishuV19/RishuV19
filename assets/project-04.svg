@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" width="1100" height="250">
+  <rect x="1" y="1" width="1098" height="248" rx="16" fill="#0E1016" stroke="#232734" stroke-width="1.5"/>
+
+  <!-- Left column -->
+  <text x="48" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2.8" fill="#E2B76A" font-weight="700">PROJECT 04</text>
+  <text x="48" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#F8FAFC">CapAble</text>
+  <text x="48" y="128" font-family="Inter, -apple-system, sans-serif" font-size="15" fill="#94A3B8">Campus Placement Intelligence Platform replacing self-claimed resumes with</text>
+  <text x="48" y="151" font-family="Inter, -apple-system, sans-serif" font-size="15" fill="#94A3B8">ML salary-tier prediction, mock interviews, and 12,000+ job analytics.</text>
+  <rect x="48" y="186" width="62" height="28" rx="14" fill="#131620" stroke="#262B3A" stroke-width="1"/>
+      <text x="79" y="204" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1">React</text>
+<rect x="120" y="186" width="77.19999999999999" height="28" rx="14" fill="#131620" stroke="#262B3A" stroke-width="1"/>
+      <text x="158.6" y="204" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1">FastAPI</text>
+<rect x="207.2" y="186" width="115.19999999999999" height="28" rx="14" fill="#131620" stroke="#262B3A" stroke-width="1"/>
+      <text x="264.79999999999995" y="204" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1">scikit-learn</text>
+<rect x="332.4" y="186" width="84.8" height="28" rx="14" fill="#131620" stroke="#262B3A" stroke-width="1"/>
+      <text x="374.79999999999995" y="204" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1">Firebase</text>
+
+  <!-- Right visual badge box -->
+  <rect x="740" y="24" width="320" height="126" rx="12" fill="#12151E" stroke="#1E2230" stroke-width="1"/>
+  <text x="900" y="48" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="11" fill="#94A3B8">TypeScript</text>
+  <circle cx="900" cy="60" r="3" fill="#E2B76A"/>
+  <line x1="900" y1="66" x2="900" y2="82" stroke="#E2B76A" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2 3"/>
+  <circle cx="900" cy="106" r="22" fill="#161A24" stroke="#E2B76A" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="900" y="113" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#E2B76A">C</text>
+
+  <!-- Right bottom stats -->
+  <text x="793" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#F8FAFC">12K+</text>
+  <text x="793" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#64748B">RECORDS</text>
+  <line x1="846" y1="168" x2="846" y2="218" stroke="#232734" stroke-width="1"/>
+
+  <text x="900" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#F8FAFC">ML</text>
+  <text x="900" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#64748B">PREDICTOR</text>
+  <line x1="953" y1="168" x2="953" y2="218" stroke="#232734" stroke-width="1"/>
+
+  <text x="1006" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#F8FAFC">Live</text>
+  <text x="1006" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#64748B">PLATFORM</text>
+</svg>

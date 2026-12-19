@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 130" width="1100" height="130">
+  <rect x="1" y="1" width="1098" height="128" rx="16" fill="#0E1016" stroke="#232734" stroke-width="1.5"/>
+  
+    <text x="137.5" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#E2B76A">85</text>
+    <text x="137.5" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#94A3B8">CONTRIBUTIONS THIS YEAR</text>
+<line x1="275" y1="26" x2="275" y2="104" stroke="#232734" stroke-width="1"/>
+    <text x="412.5" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#F8FAFC">12</text>
+    <text x="412.5" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#94A3B8">PUBLIC REPOSITORIES</text>
+<line x1="550" y1="26" x2="550" y2="104" stroke="#232734" stroke-width="1"/>
+    <text x="687.5" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#E2B76A">3</text>
+    <text x="687.5" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#94A3B8">PATENT FILINGS</text>
+<line x1="825" y1="26" x2="825" y2="104" stroke="#232734" stroke-width="1"/>
+    <text x="962.5" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#F8FAFC">5d</text>
+    <text x="962.5" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#94A3B8">LONGEST STREAK</text>
+</svg>

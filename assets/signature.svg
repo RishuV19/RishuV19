@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 175" width="1100" height="175">
+  <rect x="1" y="1" width="1098" height="173" rx="16" fill="#0E1016" stroke="#232734" stroke-width="1.5"/>
+  <text x="550" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="44" fill="#E2B76A">Rishabh Verma</text>
+  <path d="M 380,98 Q 550,112 720,96" fill="none" stroke="#E2B76A" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="550" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#94A3B8">Full-Stack Engineer · AI / ML Builder · Chandigarh University</text>
+</svg>

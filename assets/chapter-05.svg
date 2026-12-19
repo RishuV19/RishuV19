@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 100" width="1100" height="100">
+  <rect x="1" y="1" width="1098" height="98" rx="16" fill="#0E1016" stroke="#232734" stroke-width="1.5"/>
+  <text x="48" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-style="italic" fill="none" stroke="#E2B76A" stroke-opacity="0.72" stroke-width="1.2">05</text>
+  <text x="150" y="47" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F8FAFC">Commit log</text>
+  <text x="150" y="72" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#94A3B8">A year of building.</text>
+  <line x1="150" y1="84" x2="1050" y2="84" stroke="#232734" stroke-width="1"/>
+</svg>
