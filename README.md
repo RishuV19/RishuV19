@@ -27,7 +27,7 @@
 
 <br/>
 
-Computer Science Engineering student at **Chandigarh University** (`2024 – Present`), building full-stack products at the intersection of **TypeScript / Next.js**, **Artificial Intelligence**, and **Machine Learning**. My work spans national decision-intelligence systems, autonomous orbital simulation, AI workflow tools, **3 patent filings**, and national-level hackathon wins.
+Computer Science Engineering student at **Chandigarh University** (`2024 – Present`), building full-stack products at the intersection of **TypeScript / Next.js**, **Artificial Intelligence**, and **Machine Learning**. My work spans national decision-intelligence systems, autonomous orbital simulation, AI workflow tools, **7 patent filings**, and national-level hackathon wins.
 
 > *"Don't just imagine what's possible. Build it."*
 
@@ -120,13 +120,17 @@ Computer Science Engineering student at **Chandigarh University** (`2024 – Pre
 </table>
 
 <details>
-<summary><strong>🔬 View 3 Patent Contributions</strong></summary>
+<summary><strong>🔬 View 7 Patent Contributions</strong></summary>
 
 <br/>
 
-1. **AI-Driven Wearable System for Air-Based Multi-Instrument Musical Performance** — Patent No: `202611068506`
-2. **NeuroSync — AI-Assisted Wearable Circadian Sleep &amp; Cognitive Optimization System** — Patent No: `202611092906`
-3. **AquaCool Skin — Dual-Function Surface for Atmospheric Water Harvesting &amp; Passive Cooling** — Patent No: `202611114827`
+1. **NeuroSync – AI-Assisted Wearable Circadian Sleep and Cognitive Optimization System Using Bio-Signal Feedback and Adaptive Light Regulation** — Application No: `202611092906`
+2. **Smart Photonic Sleep Mask with Circadian Adaptive Sunrise Wake Simulation** — Application No: `202611092904`
+3. **AquaCool Skin: Dual-Function Surface for Atmospheric Water Harvesting and Passive Cooling** — Application No: `202611114827`
+4. **ENERGIVIEW – A Self-Healing, Energy-Generating, Sensor-Controlled Electrochromic Smart Window System** — Application No: `202611114830`
+5. **SafeLift – Intelligent Vehicle Jack with Predictive AI Stabilization and Emergency Air Cushion Deployment System** — Application No: `202611119280`
+6. **DevoidX – A Hardware-Enforced Secure Dual-Mode Mobile Device with Autonomous Storage and Self-Destruct Data Protection** — Application No: `202611106954`
+7. **ThermaVent – Passive Heat-Activated Automatic Fire Escape Window System** — Application No: `202611112995`
 
 </details>
 
