@@ -1,6 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 175" width="1100" height="175">
-  <rect x="1" y="1" width="1098" height="173" rx="16" fill="#0E1016" stroke="#232734" stroke-width="1.5"/>
-  <text x="550" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="44" fill="#E2B76A">Rishabh Verma</text>
-  <path d="M 380,98 Q 550,112 720,96" fill="none" stroke="#E2B76A" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"/>
-  <text x="550" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#94A3B8">Full-Stack Engineer · AI / ML Builder · Chandigarh University</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="880" height="170">
+  <style>
+    .ink{stroke-dasharray:1600;stroke-dashoffset:1600;fill-opacity:0;animation:ink 2.6s ease-out forwards}
+    .under{stroke-dasharray:400;stroke-dashoffset:400;animation:under 1.2s ease-out 1.9s forwards}
+    @keyframes ink{0%{stroke-dashoffset:1600;fill-opacity:0}70%{stroke-dashoffset:0;fill-opacity:0}100%{stroke-dashoffset:0;fill-opacity:1}}
+    @keyframes under{to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important;fill-opacity:1!important}}
+  </style>
+  <rect x="1" y="1" width="878" height="168" rx="18" fill="#0e0f13" stroke="#2a2d36" stroke-width="1.5"/>
+  <text class="ink" x="440" y="88" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif" font-style="italic" font-size="52" fill="#e3b25b" stroke="#e3b25b" stroke-width="0.8">Rishabh Verma</text>
+  <path class="under" d="M275 110 C 385 96, 495 120, 605 104" fill="none" stroke="#e3b25b" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="440" y="142" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif" font-style="italic" font-size="15.5" fill="#9a958b">Full-Stack Engineer · AI / ML Builder · Chandigarh University</text>
 </svg>

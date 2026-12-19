@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Rishabh Verma — Portfolio" width="100%"/>
+<img src="./assets/hero.svg" alt="Rishabh Verma — Full-Stack Engineer" width="100%"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/RishuV19">
-  <img src="https://img.shields.io/badge/GITHUB-RISHUV19-E2B76A?style=for-the-badge&logo=github&logoColor=0E1016&labelColor=181C2E"/>
+  <img src="https://img.shields.io/badge/GitHub-rishuv19-e3b25b?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: RishuV19"/>
 </a>
 <a href="mailto:rishabh19v16@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-CONTACT-E2B76A?style=for-the-badge&logo=gmail&logoColor=0E1016&labelColor=181C2E"/>
+  <img src="https://img.shields.io/badge/Email-rishabh19v16%40gmail.com-e3b25b?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=gmail&amp;logoColor=white" alt="Email Rishabh"/>
 </a>
 <a href="https://bharat-intelligence-eight.vercel.app">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-BHARAT_INTELLIGENCE-E2B76A?style=for-the-badge&logo=vercel&logoColor=0E1016&labelColor=181C2E"/>
+  <img src="https://img.shields.io/badge/Live_App-Bharat_Intelligence-e3b25b?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=vercel&amp;logoColor=white" alt="Bharat Intelligence Live"/>
 </a>
 
 <br/><br/>
@@ -71,19 +71,19 @@ Computer Science Engineering student at **Chandigarh University** (`2024 – Pre
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,c,dart&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,c,dart&theme=dark&perline=12"/>
 
 <br/><br/>
 
 **Frontend &amp; Backend**
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,fastapi,html,css,tailwind&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,fastapi,html,css,tailwind&theme=dark&perline=12"/>
 
 <br/><br/>
 
 **Databases, AI &amp; Tooling**
 
-<img src="https://skillicons.dev/icons?i=supabase,postgres,firebase,docker,git,github,linux,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=supabase,postgres,firebase,docker,git,github,linux,vscode&theme=dark&perline=12"/>
 
 </div>
 
@@ -149,10 +149,10 @@ Computer Science Engineering student at **Chandigarh University** (`2024 – Pre
 <div align="center">
 
 <a href="https://github.com/RishuV19">
-  <img src="https://img.shields.io/badge/GITHUB-RISHUV19-E2B76A?style=for-the-badge&logo=github&logoColor=0E1016&labelColor=181C2E"/>
+  <img src="https://img.shields.io/badge/GitHub-rishuv19-e3b25b?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: RishuV19"/>
 </a>
 <a href="mailto:rishabh19v16@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-RISHABH19V16%40GMAIL.COM-E2B76A?style=for-the-badge&logo=gmail&logoColor=0E1016&labelColor=181C2E"/>
+  <img src="https://img.shields.io/badge/Email-Contact-e3b25b?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=gmail&amp;logoColor=white" alt="Email Rishabh"/>
 </a>
 
 <br/><br/>
